@@ -1,0 +1,17 @@
+{
+  "searchPage": {
+    "size": 50
+  },
+  "returnCharacteristicAdeoIds": [
+    "ATT_99663"
+  ],
+  "sortParameters": {
+    "sortField": "ADEO_ID",
+    "order": "ASC"
+  },
+  "langId": "ru",
+  "readinessAndCompletenessFilterParameters": {
+    "channelId":  "#{channelId}"
+  },
+  "rmsProductFilterParameters": {}
+}
